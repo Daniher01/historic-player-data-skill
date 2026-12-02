@@ -8,6 +8,10 @@ venv/
 
 # Local outputs & caches
 player-stats/
+*_by_season.csv
+*_by_competition.csv
+*_heatmaps.json
+*_sample_raw.json
 .cache/
 
 # OS & editors
